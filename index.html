@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="keywords" content="Molde F1, Blindagem, Banho de Gel, Manutenção, Unhas, Alongamento, ABC Paulista">
+  <link rel="stylesheet" href="style.css">
+  <script src="./support.js"></script>
+  <script src="./carousel.js"></script>
+  <link rel="shortcut icon" href="images/favicon.png" type="image/png">
+</head>
+
+<body>
+  <x-dc>
+    <helmet>
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+      <link
+        href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap"
+        rel="stylesheet">
+      <title>Nails by Santossz</title>
+      <meta name="description"
+        content="Alongamento Molde F1 com formato desenhado, pronto em uma sessão. Blindagem, banho de gel e manutenção no ABC paulista. Agende pelo WhatsApp.">
+      <meta name="theme-color" content="#F4F2F1">
+      <meta property="og:type" content="website">
+      <meta property="og:title" content="Nails by Santossz — Molde F1 no ABC paulista">
+      <meta property="og:description"
+        content="Unha longa e resistente em uma sessão: Molde F1 com formato desenhado, blindagem e banho de gel.">
+      <meta property="og:image" content="uploads/unha01.jpeg">
+      <meta property="og:image:alt" content="Unhas em Molde F1 feitas pela Gi">
+      <meta name="twitter:card" content="summary_large_image">
+      <link rel="icon" href="images/favicon.png" type="image/png">
+    </helmet>
+
+    <div class="page">
+      <div id="conteudo" role="main" class="page__main">
+
+        <div class="header">
+          <div class="header__brand">
+            <span class="header__brand-name">Nails by Santossz</span>
+            <span class="mono header__brand-loc">ABC
+              paulista</span>
+          </div>
+          <a href="https://www.instagram.com/nailsbysantossz?igsi=NHAxYXR1dzNpZTE3" class="mono header__cta" target="_blank" rel="external">Instagram</a>
+        </div>
+
+        <div data-resp="hero" data-parallax-scene="" class="hero">
+          <div aria-hidden="true" data-parallax-layer="1" class="hero__decor-blob">
+          </div>
+          <canvas data-polish-canvas="" data-polish-opacity="0.3" aria-hidden="true" data-parallax-layer="3" width="300" height="482"
+            class="hero__canvas"></canvas>
+          <div data-parallax-layer="4" class="hero__content">
+            <div class="mono hero__eyebrow">
+              <span class="hero__eyebrow-dot"></span>
+              <span>Molde F1 · Blindagem · Banho de Gel · Manutenção</span>
+            </div>
+            <sc-if value="{{ isDor }}" hint-placeholder-val="{{ true }}">
+              <h1 class="hero__title hero__title--dor">
+                Cansada de esperar a unha crescer e ela quebrar antes?</h1>
+            </sc-if>
+            <sc-if value="{{ isDesejo }}">
+              <h1 class="hero__title hero__title--desejo">
+                Unhas longas e perfeitas hoje mesmo</h1>
+            </sc-if>
+            <sc-if value="{{ isMecanismo }}">
+              <h1 class="hero__title hero__title--mecanismo">
+                Molde F1: o alongamento que fica pronto rápido</h1>
+            </sc-if>
+            <p class="hero__subtitle">
+              Especialidade em Molde F1: alongamento com formato desenhado, pronto em uma sessão. Também blindagem,
+              banho de gel e manutenção, no ABC paulista.</p>
+            <div class="hero__actions">
+              <a href="https://wa.me/5511977112443?utm_source=lp&amp;utm_medium=hero&amp;text=Ol%C3%A1%2C%20Gi%2C%20gostaria%20de%20marcar%20um%20hor%C3%A1rio%20com%20voc%C3%AA%21" class="hero__cta" target="_blank" rel="external" >{{
+                ctaLabel }}</a>
+              <span class="mono hero__cta-note">Resposta
+                rápida • Sem compromisso</span>
+            </div>
+            <div class="hero__proof">
+              <span class="mono hero__proof-badge">
+                +550 clientes atendidas no ABC</span>
+            </div>
+          </div>
+          <div data-resp="hero-side" class="hero__side">
+            <img src="images/esmalte-hero.png" alt="Esmalte rosa" class="hero__product-img">
+          </div>
+        </div>
+
+        <div aria-hidden="true" class="marquee">
+          <div class="marquee__track">
+            <div class="marquee__group">
+              <span>MOLDE F1</span><span class="marquee__dot">·</span><span>BLINDAGEM</span><span
+                class="marquee__dot">·</span><span>BANHO DE GEL</span><span
+                class="marquee__dot">·</span><span>MANUTENÇÃO</span><span class="marquee__dot">·</span>
+            </div>
+            <div class="marquee__group">
+              <span>MOLDE F1</span><span class="marquee__dot">·</span><span>BLINDAGEM</span><span
+                class="marquee__dot">·</span><span>BANHO DE GEL</span><span
+                class="marquee__dot">·</span><span>MANUTENÇÃO</span><span class="marquee__dot">·</span>
+            </div>
+          </div>
+        </div>
+
+        <div data-reveal="" class="services">
+            <div class="services__intro">
+              <div class="services__heading-group">
+                <span class="mono eyebrow">serviços
+                  do estúdio</span>
+                <h2 class="services__title">
+                  Molde F1 é a especialidade.<br><span class="title-accent">E não é o único serviço.</span></h2>
+              </div>
+              <p class="services__desc">
+                O Molde F1 resolve comprimento e formato na hora. Blindagem, banho de gel e manutenção entram conforme o
+                que sua unha pedir.</p>
+            </div>
+            <div class="services__grid" data-resp="g4">
+              <a href="https://wa.me/5511977112443?utm_source=lp&amp;utm_medium=servicos&amp;text=Ol%C3%A1%2C%20Gi%21%20Tudo%20bem%3F%20Gostaria%20de%20marcar%20um%20hor%C3%A1rio%20para%20fazer%20Molde%20F1."
+                class="service-card service-card--f1" target="_blank" rel="external">
+                <img src="images/MoldeF1.jpeg" alt="" loading="lazy" class="service-card-photo">
+                <div class="service-card-badge"><span class="service-card-dot"></span>mais procurado</div>
+                <div class="service-card-body">
+                  <h3>Molde F1</h3>
+                  <p>Alongamento com formato desenhado do jeito que você quer!</p>
+                </div>
+                <span class="service-card-cta">Agendar Molde F1</span>
+              </a>
+              <a href="https://wa.me/5511977112443?utm_source=lp&amp;utm_medium=servicos&amp;text=Ol%C3%A1%2C%20Gi%21%20Tudo%20bem%3F%20Gostaria%20de%20marcar%20um%20hor%C3%A1rio%20para%20fazer%20Banho%20de%20Gel."
+                class="service-card service-card--gel" target="_blank" rel="external">
+                <img src="images/BanhoDeGel.jpeg" alt="" loading="lazy" class="service-card-photo">
+                <div class="service-card-badge"><span class="service-card-dot"></span>acabamento</div>
+                <div class="service-card-body">
+                  <h3>Banho de Gel</h3>
+                  <p>Acabamento resistente e brilho que dura, sobre a sua unha natural.</p>
+                </div>
+                <span class="service-card-cta">Agendar Banho de Gel</span>
+              </a>
+              <a href="https://wa.me/5511977112443?utm_source=lp&amp;utm_medium=servicos&amp;text=Ol%C3%A1%2C%20Gi%21%20Tudo%20bem%3F%20Gostaria%20de%20marcar%20um%20hor%C3%A1rio%20para%20fazer%20Blindagem."
+                class="service-card service-card--blindagem" target="_blank" rel="external">
+                <img src="images/Blindagem.jpeg" alt="" loading="lazy" class="service-card-photo">
+                <div class="service-card-badge"><span class="service-card-dot"></span>proteção</div>
+                <div class="service-card-body">
+                  <h3>Blindagem</h3>
+                  <p>Camada de proteção que segura a unha natural enquanto ela cresce mais forte.</p>
+                </div>
+                <span class="service-card-cta">Agendar Blindagem</span>
+              </a>
+              <a href="https://wa.me/5511977112443?utm_source=lp&amp;utm_medium=servicos&amp;text=Ol%C3%A1%2C%20Gi%21%20Tudo%20bem%3F%20Gostaria%20de%20marcar%20um%20hor%C3%A1rio%20para%20fazer%20Manuten%C3%A7%C3%A3o."
+                class="service-card service-card--manutencao" target="_blank" rel="external">
+                <img src="images/unha11.jpeg" alt="" loading="lazy" class="service-card-photo">
+                <div class="service-card-badge"><span class="service-card-dot"></span>retoque</div>
+                <div class="service-card-body">
+                  <h3>Manutenção</h3>
+                  <p>Retoque periódico que mantém o efeito, a força e o design em dia.</p>
+                </div>
+                <span class="service-card-cta">Agendar Manutenção</span>
+              </a>
+            </div>
+        </div>
+
+        <div data-reveal="" class="problem">
+            <div class="problem__intro">
+              <span class="mono eyebrow">o
+                problema</span>
+              <h2 class="problem__title">
+                Você já perdeu a conta de quantas vezes arrumou a unha e ela quebrou de novo.</h2>
+              <p class="problem__desc">Não é falta de
+                cuidado. É que a unha natural, sozinha, não aguenta o dia a dia. Se a sua unha vive lascando ou ficando
+                fraca depois de qualquer esmaltação, você não está sozinha e o problema não é você.</p>
+            </div>
+            <div class="problem__grid" data-resp="g3">
+              <div class="surface-card problem-card">
+                Arrumou a unha e ela já quebrou de novo</div>
+              <div class="surface-card problem-card">
+                Gastou com esmaltação que não durou nem uma semana</div>
+              <div class="surface-card problem-card">
+                Sente vergonha de mostrar a mão em fotos</div>
+              <div class="surface-card problem-card">
+                Cansou de esperar a unha crescer pra ter o formato que quer</div>
+              <div class="surface-card problem-card">
+                Tem medo de investir num salão novo e se frustrar</div>
+              <div class="problem-card--highlight">
+                Ainda não conhece o Molde F1 feito com técnica e material certos</div>
+            </div>
+        </div>
+
+        <div data-reveal="" class="gallery">
+            <div class="gallery__intro">
+              <span class="mono eyebrow">galeria
+                de inspiração</span>
+              <h2 class="gallery__title">
+                Escolha a unha que você<br><span class="title-accent">quer levar daqui.</span></h2>
+              <span class="mono gallery__count">12
+                modelos — arraste para o lado </span>
+              <p class="gallery__desc">
+                Arraste, veja os modelos e salve o que gostou. No WhatsApp, você só manda o número da inspiração.</p>
+            </div>
+
+          <x-import component-from-global-scope="CoverflowCarousel" slides="{{ gallerySlides }}"
+            hint-size="100%,520px"></x-import>
+          <div class="gallery__cta-row">
+            <a href="https://wa.me/5511977112443?utm_source=lp&amp;utm_medium=galeria" class="gallery__cta">Mandar minha
+              inspiração</a>
+          </div>
+        </div>
+        <div data-reveal="" class="benefits">
+          <div class="benefits__heading">
+            <h2 class="benefits__title">o que muda pra você</h2>
+            <span class="benefits__title-accent">/benefícios</span>
+          </div>
+          <div class="benefits__grid" data-resp="g4">
+            <div class="surface-card benefit-card">
+              <span class="mono benefit-card__index">01</span><span
+                class="benefit-card__text">Deixa de se preocupar toda vez que bate a unha em algo</span>
+            </div>
+            <div class="surface-card benefit-card">
+              <span class="mono benefit-card__index">02</span><span
+                class="benefit-card__text">Mãos com aparência de cuidado o tempo todo, não só nos
+                primeiros dias</span>
+            </div>
+            <div class="surface-card benefit-card">
+              <span class="mono benefit-card__index">03</span><span
+                class="benefit-card__text">Ganha tempo: menos retoque, menos volta ao salão por
+                quebra</span>
+            </div>
+            <div class="surface-card benefit-card">
+              <span class="mono benefit-card__index">04</span><span
+                class="benefit-card__text">Autoestima sobe quando você olha pra própria mão sem querer
+                esconder</span>
+            </div>
+            <div class="surface-card benefit-card">
+              <span class="mono benefit-card__index">05</span><span
+                class="benefit-card__text">Materiais de alta qualidade sem precisar pesquisar ou
+                arriscar</span>
+            </div>
+            <div class="surface-card benefit-card">
+              <span class="mono benefit-card__index">06</span><span
+                class="benefit-card__text">Atendimento humanizado: a hora da unha vira um momento
+                seu</span>
+            </div>
+            <div class="surface-card benefit-card">
+              <span class="mono benefit-card__index">07</span><span
+                class="benefit-card__text">Design no Molde F1 fica pronto rápido, sem abrir mão do
+                capricho</span>
+            </div>
+            <a href="https://wa.me/5511977112443?utm_source=lp&amp;utm_medium=beneficios" class="benefits__cta">Quero meu Molde F1<span
+                class="mono benefits__cta-sub" target="_blank" rel="external">agendar pelo
+                WhatsApp </span></a>
+          </div>
+        </div> 
+<!---
+        <div data-reveal="" class="proof">
+          <span class="mono eyebrow">prova
+            social</span>
+          <div class="proof__grid" data-resp="g3">
+            <div class="proof-card">
+              <span class="mono proof-card__quote">[INSERIR
+                DEPOIMENTO 1 — resultado: unha parou de quebrar / autoestima]</span><span
+                class="mono proof-card__name">nome + foto</span>
+            </div>
+            <div class="proof-card">
+              <span class="mono proof-card__quote">[INSERIR
+                DEPOIMENTO 2 — resultado numérico ou tempo de duração]</span><span
+                class="mono proof-card__name">nome + foto</span>
+            </div>
+            <div class="proof-card">
+              <span class="mono proof-card__quote">[INSERIR
+                DEPOIMENTO 3 — experiência do atendimento]</span><span
+                class="mono proof-card__name">nome + foto</span>
+            </div>
+          </div>
+          <span class="proof__note">Nada foi inventado: substitua os
+            placeholders quando tiver fotos de antes/depois e relatos reais.</span>
+        </div>
+-->
+        <div data-reveal=""
+          data-resp="card duo"
+          class="how">
+          <div class="how__left">
+            <h2 class="how__title">Como
+              funciona</h2>
+            <div class="how__steps">
+              <div class="how__step"><span
+                  class="mono how__step-num">01</span><span
+                  class="how__step-text">Você chama no WhatsApp e conta como está sua unha
+                  hoje</span></div>
+              <div class="how__step"><span
+                  class="mono how__step-num">02</span><span
+                  class="how__step-text">Agendamos o melhor horário pra você, no ABC
+                  paulista</span></div>
+              <div class="how__step"><span
+                  class="mono how__step-num">03</span><span
+                  class="how__step-text">Avaliação rápida + aplicação do Molde F1 (com blindagem
+                  por baixo, quando sua unha precisar)</span></div>
+              <div class="how__step"><span
+                  class="mono how__step-num">04</span><span
+                  class="how__step-text">Você sai com unha protegida, fortalecida e no design que
+                  escolheu</span></div>
+            </div>
+            <p class="how__quote">Cada esmaltação
+              que quebra em poucos dias é dinheiro e tempo indo embora. O Molde F1 corta esse ciclo.</p>
+          </div>
+          <div class="how__right">
+            <div class="how__info">
+              <span class="mono how__info-label">incluso</span><span
+                class="how__info-text">Avaliação da unha, aplicação da técnica (Molde F1,
+                Blindagem, Banho de Gel ou Manutenção) e materiais de alta durabilidade.</span>
+            </div>
+            <div class="how__info how__info--highlight">
+              <span class="mono how__info-label">investimento</span><span
+                class="mono how__info-text--mono"> 
+                Molde F1, Blindagem, Banho de Gel, Manutenção</span>
+            </div>
+            <div class="how__info">
+              <span class="mono how__info-label">pagamento</span><span
+                class="mono how__info-text--mono-tight">Pix, cartão,
+                dinheiro</span>
+            </div>
+          </div>
+        </div>
+
+        <div data-reveal="" data-resp="duo" class="objections">
+          <div class="objections__right">
+            <div class="guarantee">
+              <span class="mono eyebrow">garantia</span>
+              <span class="guarantee__text">Avaliação individual antes de qualquer aplicação: a
+                técnica é ajustada ao estado real da sua unha, não é padrão único pra todo mundo.</span>
+              <span class="guarantee__text guarantee__text--muted">Se algo não ficar do jeito que combinamos,
+                você tem retorno para ajuste sem custo extra, dentro do prazo definido no atendimento.</span>
+            </div>
+            <div class="agenda">
+              <span class="mono eyebrow agenda__eyebrow">agenda</span>
+              <span class="agenda__text">Horários limitados por semana: o atendimento é
+                individual e cuidadoso, então não são muitas vagas por dia.</span>
+              <sc-if value="{{ showBonus }}" hint-placeholder-val="{{ true }}">
+              </sc-if>
+            </div>
+          </div>
+        </div>
+
+        <div data-reveal="" class="faq">
+          <h2 class="faq__title">Perguntas frequentes</h2>
+          <div data-resp="duo" class="faq__grid">
+            <div class="surface-card faq-card">
+              <h3 class="faq-card__q">Quanto tempo dura o atendimento?</h3><span
+                class="faq-card__a">Depende do serviço escolhido, mas o processo
+                é rápido e você já sai com o resultado pronto.</span>
+            </div>
+            <div class="surface-card faq-card">
+              <h3 class="faq-card__q">Serve pra unha curta, roída ou muito fraca?</h3><span
+                class="faq-card__a">Sim, o Molde F1 com blindagem foi pensado
+                exatamente pra esse caso.</span>
+            </div>
+            <div class="surface-card faq-card">
+              <h3 class="faq-card__q">E se eu não gostar do resultado?</h3><span
+                class="faq-card__a">Você tem retorno para ajuste sem custo extra,
+                dentro do prazo combinado no atendimento.</span>
+            </div>
+            <div class="surface-card faq-card">
+              <h3 class="faq-card__q">Precisa de manutenção depois?</h3><span
+                class="faq-card__a">Sim, recomendamos manutenção periódica pra
+                manter o efeito e a força da unha.</span>
+            </div>
+            <div class="surface-card faq-card">
+              <h3 class="faq-card__q">Quais as formas de pagamento?</h3><span
+                class="mono faq-card__a--mono"> Pix,
+                cartão, dinheiro</span>
+            </div>
+            <div class="surface-card faq-card">
+              <h3 class="faq-card__q">Atende em qual região?</h3><span
+                class="faq-card__a">ABC paulista.</span>
+            </div>
+          </div>
+        </div>
+
+        <div data-reveal=""
+          data-resp="card-cta"
+          class="final-cta">
+          <h2 class="final-cta__title">
+            Sua unha não precisa esperar pra ficar do jeito que você quer</h2>
+          <p class="final-cta__desc">E sua autoestima
+            não precisa esperar mais um mês pra melhorar.</p>
+          <div class="final-cta__actions">
+            <a href="https://wa.me/5511977112443?utm_source=lp&amp;utm_medium=final" class="final-cta__button" target="_blank" rel="external">Agendar
+              minhas unhas agora</a>
+            <span class="mono final-cta__note">Vagas limitadas
+              esta semana • Resposta rápida no WhatsApp</span>
+          </div>
+        </div>
+
+        <div class="footer">
+          <p class="footer__ps">
+            <strong>PS:</strong> cada dia que você adia é mais um dia com a unha vulnerável. O
+            Molde F1 da Gi existe pra você parar de remendar e sair com a unha pronta de verdade. Chama no
+            WhatsApp e garante seu horário.
+          </p>
+          <div class="footer__bottom">
+            <span class="footer__brand">Nails by Santossz</span>
+            <span class="mono footer__meta">ABC paulista • <a
+                href="#">política de privacidade</a></span>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </x-dc>
+  <script type="text/x-dc" data-dc-script
+    data-props="{&quot;headlineAngle&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;dor&quot;,&quot;desejo&quot;,&quot;mecanismo&quot;],&quot;default&quot;:&quot;dor&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Teste A/B&quot;},&quot;ctaLabel&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;Agendar pelo WhatsApp&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Teste A/B&quot;},&quot;showBonus&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Escassez&quot;}}">
+class Component extends DCLogic {
+  componentDidMount() {
+    this._setupReveal();
+    this._setupPolish();
+    this._setupParallax();
+  }
+  componentWillUnmount() {
+    if (this._polishRaf) cancelAnimationFrame(this._polishRaf);
+    if (this._onParallax) {
+      window.removeEventListener("scroll", this._onParallax);
+      window.removeEventListener("resize", this._onParallax);
+    }
+  }
+  _setupParallax() {
+    const cena = document.querySelector("[data-parallax-scene]");
+    if (!cena) {
+      setTimeout(() => this._setupParallax(), 300);
+      return;
+    }
+    if (cena.__parallaxBound) return;
+    cena.__parallaxBound = true;
+
+    // quem pediu menos movimento nao recebe parallax nenhum
+    if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+    let agendado = false;
+    const aplicar = () => {
+      agendado = false;
+      const r = cena.getBoundingClientRect();
+      // 0 = topo da cena no topo da tela; 1 = cena terminou de sair
+      const p = Math.min(1, Math.max(0, -r.top / Math.max(r.height, 1)));
+      cena.style.setProperty("--p", p.toFixed(4));
+    };
+    this._onParallax = () => {
+      if (agendado) return;
+      agendado = true;
+      requestAnimationFrame(aplicar);
+    };
+    window.addEventListener("scroll", this._onParallax, { passive: true });
+    window.addEventListener("resize", this._onParallax);
+    aplicar();
+  }
+  _setupPolish() {
+    const canvas = document.querySelector("[data-polish-canvas]");
+    if (!canvas) {
+      setTimeout(() => this._setupPolish(), 300);
+      return;
+    }
+    if (canvas.__polishBound) return;
+    canvas.__polishBound = true;
+
+    // O vídeo de origem tem 121 quadros, mas do 101 em diante o frasco fica
+    // imóvel (~1s parado) e o último quadro não volta para a pose do primeiro.
+    // Então usamos só o trecho com movimento e tocamos em vaivém: sem pausa e
+    // sem o corte seco que aparecia ao reiniciar o loop.
+    const ultimoQuadro = 100;
+    const totalFrames = ultimoQuadro + 1;
+    const fps = 20;                                  // mesma cadência do vídeo
+    // os frames já vêm recortados no frasco, sem borda vazia em volta
+    const SRC = { x: 0, y: 0, w: 300, h: 482 };
+
+    const images = [];
+    for (let i = 0; i < totalFrames; i++) {
+      const img = new Image();
+      // o ?v muda quando os frames sao trocados: sem isso o navegador serve
+      // os antigos do cache, porque o nome do arquivo continua o mesmo
+      img.src = `uploads/frames/frame_${String(i).padStart(3, "0")}.webp?v=2`;
+      images.push(img);
+    }
+
+    const ctx = canvas.getContext("2d");
+    canvas.width = SRC.w;
+    canvas.height = SRC.h;
+
+    let frame = 0, sentido = 1, lastDraw = 0, onScreen = true;
+    const opacidadeFinal = canvas.dataset.polishOpacity || "1";
+    const draw = () => {
+      const img = images[frame];
+      if (!img || !img.complete || !img.naturalWidth) return;
+      ctx.clearRect(0, 0, SRC.w, SRC.h);
+      ctx.drawImage(img, SRC.x, SRC.y, SRC.w, SRC.h, 0, 0, SRC.w, SRC.h);
+      canvas.style.opacity = opacidadeFinal;
+    };
+
+    // fora da tela o loop pausa: nada de gastar CPU no resto da página
+    if (window.IntersectionObserver) {
+      const io = new IntersectionObserver(entries => { onScreen = entries[0].isIntersecting; });
+      io.observe(canvas);
+    }
+
+    const tick = (now) => {
+      this._polishRaf = requestAnimationFrame(tick);
+      if (!onScreen || now - lastDraw < 1000 / fps) return;
+      lastDraw = now;
+      draw();
+      frame += sentido;
+      if (frame >= ultimoQuadro) { frame = ultimoQuadro; sentido = -1; }
+      else if (frame <= 0) { frame = 0; sentido = 1; }
+    };
+
+    images[0].addEventListener("load", draw);
+    draw();
+    this._polishRaf = requestAnimationFrame(tick);
+  }
+  componentDidUpdate() {
+    this._setupReveal();
+    this._setupPolish();
+    this._setupParallax();
+  }
+  _setupReveal() {
+    const nodes = Array.from(document.querySelectorAll("[data-reveal]")).filter(n => !n.__revealed);
+    if (!nodes.length) return;
+    const show = n => {
+      n.style.opacity = "1";
+      n.style.transform = "none";
+    };
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          show(e.target);
+          io.unobserve(e.target);
+        }
+      });
+    }, { rootMargin: "0px 0px -12% 0px", threshold: 0.08 });
+    nodes.forEach(n => {
+      n.__revealed = true;
+      n.style.transition = "opacity var(--dur-slow) var(--ease-soft), transform var(--dur-slow) var(--ease)";
+      const r = n.getBoundingClientRect();
+      if (r.top < window.innerHeight * 0.9) { show(n); return; }
+      n.style.opacity = "0";
+      n.style.transform = "translateY(28px)";
+      io.observe(n);
+    });
+    setTimeout(() => nodes.forEach(show), 3500);
+  }
+  renderVals() {
+    const angle = this.props.headlineAngle ?? "dor";
+    const tones = ["var(--tint-1)", "var(--tint-2)", "var(--tint-3)", "var(--brand-softer)"];
+    const names = [
+      ["Azul serenity", "molde F1", "uploads/unha01.jpeg"],
+      ["Francesinha branca com flor", "molde F1", "uploads/unha02.jpeg"],
+      ["Rosa marmorizado", "molde F1", "uploads/unha03.jpeg"],
+      ["Degradê colorido", "molde F1", "uploads/unha04.jpeg"],
+      ["Siciliana", "molde F1", "uploads/unha05.jpeg"],
+      ["Mix retrô", "molde F1", "uploads/unha06.jpeg"],
+      ["Mix colorido com brilho", "molde F1", "images/unha07.jpeg"],
+      ["Azul marinho com estrelas", "molde F1", "images/unha08.jpeg"],
+      ["Francesinha com poás", "molde F1", "images/unha09.jpeg"],
+      ["Animal print com estrelas", "molde F1", "images/unha10.jpeg"],
+      ["Xadrez verde com corações", "molde F1", "images/unha11.jpeg"],
+      ["Lilás com charms dourados", "molde F1", "images/unha12.jpeg"]
+    ];
+    return {
+      gallerySlides: names.map((n, i) => ({
+        title: n[0],
+        subtitle: n[1],
+        src: n[2] || undefined,
+        alt: n[0] + " — " + n[1],
+        tone: tones[i % tones.length],
+        placeholder: "foto " + String(i + 1).padStart(2, "0")
+      })),
+      isDor: angle === "dor",
+      isDesejo: angle === "desejo",
+      isMecanismo: angle === "mecanismo",
+      ctaLabel: this.props.ctaLabel ?? "Agendar pelo WhatsApp",
+      showBonus: this.props.showBonus ?? true
+    };
+  }
+}
+</script>
+</body>
+
+</html>
