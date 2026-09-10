@@ -205,7 +205,7 @@
         height: "calc(var(--cf-card) * 1.28)",
         overflow: "hidden",
         borderRadius: 20,
-        background: slide.src ? "#F2DDE5" : `repeating-linear-gradient(135deg, ${slide.tone || "#F2DDE5"} 0 12px, #FBFAF9 12px 24px)`,
+        background: slide.src ? "#ECE9E7" : `repeating-linear-gradient(135deg, ${slide.tone || "#ECE9E7"} 0 12px, #FBFAF9 12px 24px)`,
         boxShadow: "0 24px 48px rgba(20,18,16,0.16)",
         willChange: "transform",
         display: "flex",
